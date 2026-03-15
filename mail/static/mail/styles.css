@@ -1,0 +1,12 @@
+textarea {
+    min-height: 400px;
+}
+
+.list-group-item{
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.read{
+    background-color: gray;
+}
